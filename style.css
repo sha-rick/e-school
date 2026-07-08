@@ -1,0 +1,228 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+/* .poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+} */
+.fnt500{
+    font-weight: 500 ;
+}
+
+.hed1 {
+    
+    font-size: xxx-large;
+    font-weight: 700;
+}
+
+.tac {
+    text-align: center;
+}
+
+.pcolor {
+    color: #FD511A;
+}
+
+header {
+    background: #F0FFF0;
+    height: 90vh;
+    padding: 20px 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.sbtn {
+    padding: 10px 20px;
+    background: #21B573;
+    color: white;
+    border: none;
+    border-radius: 50px;
+}
+.mrt{
+    margin-top: 20px;
+}
+
+.sbtn:hover {
+    background-color: aliceblue;
+    color: black;
+
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 20px;
+
+
+}
+
+.menu ul li a {
+    text-decoration: none;
+    gap: 2px;
+    color: black;
+}
+
+.intro {
+    /* display: grid;
+    align-items: center;
+    grid-template-columns: repeat(2,1fr); */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.intro .left h1 {
+    font: 700;
+    font-family: "poppines";
+    line-height: 70px;
+
+}
+
+.txtcol {
+    color: #21B573;
+}
+
+/* .left{
+    position: absolute;
+
+}
+.right{
+    position: relative;
+} */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+.card {
+    margin-top: 70px;
+    background-color: #eafbf2;
+    gap: 10px;
+    text-align: center;
+    padding: 20px 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.card:hover,
+.card:nth-child(2) {
+    background-color: #FFFFFF;
+    transform: translate(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+section {
+    margin: 100px 10%;
+
+}
+
+.mcard {
+    margin-top: 50px;
+}
+
+.cources {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.corce img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+
+
+}
+
+.corce {
+    margin-top: 70px;
+    background-color: #ffffff;
+    transform: translate(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    padding: 20px 10px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+.corce:hover{
+    transform: translate(-1px);
+    box-shadow: 0 0 0 0 ;
+    transition: .1s;
+
+}
+
+.corce h1 {
+    margin: 30px 10px;
+}
+
+.corce p {
+    font-size: larger;
+    font-weight: 500;
+    margin: 10px 10px;
+}
+
+.deails {
+    display: flex;
+    justify-content: space-between;
+}
+
+.deails img {
+    width: 25px;
+    height: 25px;
+}
+
+.time {
+    display: flex;
+    align-items: center;
+}
+
+.seat {
+    display: flex;
+    align-items: center;
+}
+
+/* Tesilmonial */
+
+.mart{
+    margin-top: 70px;
+}
+.tcomment{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 50px;
+}
+.tcomment img{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.commnt p{
+    font-size: larger;
+}
+footer{
+        display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr ;
+    background-color:#282531 ;
+    color: white;
+    padding: 20px 30px;
+    gap: 20px;
+}
